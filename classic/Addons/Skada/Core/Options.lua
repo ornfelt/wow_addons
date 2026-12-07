@@ -127,7 +127,8 @@ Skada.defaults = {
 		icon = {radius = 80, minimapPos = 195},
 		modules = {},
 		report = {mode = "Damage", set = "current", channel = "Say", chantype = "preset", number = 10},
-		reset = {instance = 1, join = 3, leave = 1},
+		-- join 2: a group join resets without the "Do you want to reset Skada?" popup (3 = ask; the user, 2026-12-07)
+		reset = {instance = 1, join = 2, leave = 1},
 		toast = {spawn_point = "BOTTOM", duration = 5, opacity = 0.75},
 		modulesBlocked = {
 			["Absorbed Damage"] = true,

@@ -344,7 +344,7 @@ local function _acquireToast()
 		toast_icon:SetHeight(DEFAULT_ICON_SIZE)
 		toast.icon = toast_icon
 
-		local title = toast:CreateFontString(nil, "BORDER", "FriendsFont_Normal")
+		local title = toast:CreateFontString(nil, "BORDER", "GameFontHighlight") -- 1.12 has no FriendsFont_Normal (3.x)
 		title:SetJustifyH("LEFT")
 		title:SetJustifyV("MIDDLE")
 		title:SetWordWrap(true)
@@ -373,7 +373,7 @@ local function _acquireToast()
 
 		focus.dismiss_button = dismiss_button
 
-		local text = toast:CreateFontString(nil, "BORDER", "FriendsFont_Normal")
+		local text = toast:CreateFontString(nil, "BORDER", "GameFontHighlight") -- 1.12 has no FriendsFont_Normal (3.x)
 		text:SetJustifyH("LEFT")
 		text:SetJustifyV("MIDDLE")
 		text:SetWordWrap(true)

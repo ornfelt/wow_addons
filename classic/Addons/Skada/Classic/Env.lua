@@ -474,6 +474,8 @@ function methods.SetMotionScriptsWhileDisabled() end
 function methods.SetHorizTile() end
 function methods.SetVertTile() end
 function methods.SetNonSpaceWrap() end
+-- 2.x: the text's height (the toast sizes itself by it); a 1.12 font string without a set height reports its text's
+function methods.GetStringHeight(self) return self:GetHeight() end
 function methods.SetIndentedWordWrap() end
 function methods.SetRotatesTexture() end
 function methods.SetDrawLayer() end
@@ -506,7 +508,7 @@ local FRAME_METHODS = {
 	"SetNormalFontObject", "GetNormalFontObject", "SetCountInvisibleLetters", "SetCursorPosition", "GetCursorPosition"
 }
 local TEXTURE_METHODS = {"SetSize", "GetSize", "SetHorizTile", "SetVertTile", "SetRotatesTexture", "SetDrawLayer"}
-local FONTSTRING_METHODS = {"SetSize", "GetSize", "SetWordWrap", "CanWordWrap", "SetNonSpaceWrap", "SetIndentedWordWrap", "CopyFontObject"}
+local FONTSTRING_METHODS = {"SetSize", "GetSize", "SetWordWrap", "CanWordWrap", "SetNonSpaceWrap", "SetIndentedWordWrap", "CopyFontObject", "GetStringHeight"}
 
 local wrap -- wrap(object): the methods above on one widget (and the regions it creates)
 

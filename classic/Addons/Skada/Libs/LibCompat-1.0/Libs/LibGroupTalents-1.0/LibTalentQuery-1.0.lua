@@ -149,6 +149,11 @@ function lib:Query(unit)
 	if UnitIsUnit(unit, "player") then
 		self.events:Fire("TalentQuery_Ready", UnitName("player"), nil, "player")
 	else
+		-- 1.12 has no talent inspection (no INSPECT_TALENT_READY, no inspect argument to GetTalentTabInfo): a queued
+		-- inspect never comes back, and CheckInspectQueue would NotifyInspect the group in turn every INSPECTTIMEOUT s
+		-- for good. vmangos and MangosZero make each inspect the player's server-side selection (HandleInspectOpcode),
+		-- so GM commands and `.gps` went to a party member. Only the player's own talents are read on 1.12.
+		do return end
 		if type(unit) ~= "string" then
 			error(string.format(("Bad argument #2 to 'Query'. Expected %q, received %q (%s)"), "string", type(unit), tostring(unit)), 2)
 		elseif not UnitExists(unit) or not UnitIsPlayer(unit) then

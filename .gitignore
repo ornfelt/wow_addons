@@ -11,6 +11,7 @@ cache.md5
 **/SavedVariables/Blizzard_TrainerUI.lua
 **/SavedVariables/Blizzard_TimeManager.lua
 **/SavedVariables/CharSetupHelper.lua
+**/SavedVariables/AutoplayHelper.lua
 **/SavedVariables/Blizzard_AuctionUI.lua
 **/SavedVariables/DBM-Core.lua
 **/SavedVariables/DBM-StatusBarTimers.lua

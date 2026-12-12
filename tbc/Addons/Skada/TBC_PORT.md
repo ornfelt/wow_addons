@@ -43,7 +43,7 @@ and the total, the menus and a submenu, choosing a segment from the menu, the re
 Cancel, the report window, all 31 options pages, reloads) and five real fights - 0 Lua errors, no
 error dialog. It found the empty menus above.
 
-## my_wow's TBC client (`Code2/Wow/tools/my_wow/c/wow`, 2026-11-23)
+## my_wow's TBC client (`dev/wow/my_wow/c/wow`, 2026-11-23)
 
 Skada works on it with the same files. The fixes were in the client, not the addon (apart from the
 TabGroup width above, which is right on the real client too). The client was missing these addon APIs:

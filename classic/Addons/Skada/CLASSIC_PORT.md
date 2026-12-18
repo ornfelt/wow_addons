@@ -3,8 +3,8 @@
 This is the TBC port (`tbc/Addons/Skada`, see `TBC_PORT.md`) taken one step further back, to the
 1.12.1 client (interface 11200). Same files, same design: `diff -r tbc/Addons/Skada classic/Addons/Skada`
 shows the port. It replaces DPSMate: `classic/sync_addon.ps1` / `.sh` removes every `DPSMate*` dir
-from the client when it syncs Skada (`-KeepReplaced` / `--keep-replaced` keeps them; the repo keeps
-its DPSMate copies in `classic/Addons`).
+from the client when it syncs Skada (`-KeepReplaced` / `--keep-replaced` keeps them; the repo no
+longer has DPSMate).
 
 ## Why it is more than the TBC port
 

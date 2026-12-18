@@ -8,7 +8,7 @@
 # --reverse (or sync_addon_reverse.sh) syncs the other way: client -> repo, for testing an
 # addon changed in the client; git shows what changed and restores the repo copy.
 # Syncing Skada also removes the addons it replaces in the client (every DPSMate* dir: the repo
-# keeps its copies in classic/Addons); --keep-replaced leaves them.
+# no longer has DPSMate); --keep-replaced leaves them.
 #
 # Usage examples:
 # sync Skada (default) into $wow_classic_dir/Interface/AddOns:

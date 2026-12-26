@@ -152,7 +152,8 @@ function events.RAID_ROSTER_UPDATE(event)
 
 	for i = 1, amount do
 		local name, realm = UnitName(prefix .. i)
-		if not realm or realm == "" then
+		-- a member that is not loaded yet has no name (a raid of bots just made)
+		if name and (not realm or realm == "") then
 			groupMembers[name] = true
 			if guildieX[name] then
 				guildieX[name] = nil

@@ -2970,7 +2970,7 @@ HandyNotes_HandyNotesDB = {
 				["icon"] = 1,
 				["desc"] = "1388:0 1452:0 1454:0",
 			},
-			[63760000] = {
+			[63760001] = {
 				["title"] = "1360 OrgrimmarExitW",
 				["icon"] = 1,
 				["desc"] = "1359:0 1454:0",
@@ -18533,7 +18533,7 @@ HandyNotes_HandyNotesDB = {
 				["icon"] = 1,
 				["desc"] = "2361:0 2367:0",
 			},
-			[51920000] = {
+			[51919999] = {
 				["title"] = "2367 Silithus76",
 				["icon"] = 1,
 				["desc"] = "2366:0",
@@ -18613,7 +18613,7 @@ HandyNotes_HandyNotesDB = {
 				["icon"] = 1,
 				["desc"] = "2294:0 2350:0 2353:0",
 			},
-			[62060000] = {
+			[62059999] = {
 				["title"] = "2365 Silithus74",
 				["icon"] = 1,
 				["desc"] = "2361:0",
